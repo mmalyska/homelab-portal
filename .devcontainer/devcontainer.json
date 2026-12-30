@@ -1,6 +1,6 @@
 {
   "name": "Homelab Portal",
-  "image": "ghcr.io/mmalyska/dev-workstation:2.0.0@sha256:5333fd9d46f8d7c5d3b18b3fb7ea3dc1342dbc55207973151f095dde1aa169e9",
+  "image": "ghcr.io/mmalyska/dev-workstation:2.0.0@sha256:bb25def36c9417e9ef152e049a6ce021dc2c47e151947fbbd88986f69790bad3",
   "features": {
     "ghcr.io/devcontainers/features/common-utils:2": {
       "installZsh": false,
